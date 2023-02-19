@@ -10,3 +10,9 @@ On Ubuntu 22.04 the clang (or gcc/g++) compiler is installed in /usr/bin/ where 
       vars:
         config_opt: '-D CMAKE_CXX_COMPILER=/usr/bin/g++'
 ```
+
+2023-02-19:
+
+To install gr-limesdr and LimeSuiteGUI (for flashing images), make sure you are using gnuradio=3.8 by using the recipe gnuradio38 on prefix initialization. Then apt-get install freeglut3-dev and libwxgtk3.0-dev (or [libwxgtk3.0-gtk3-dev on Ubuntu 20.04](https://askubuntu.com/questions/1241217/package-libwxgtk3-0-dev-has-no-installation-candidate-on-ubuntu-20-04)). Finally install gr-limesdr using `pybombs install gr-limesdr`
+
+Then run `pybombs install 
